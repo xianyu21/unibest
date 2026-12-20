@@ -4,5 +4,8 @@
   "assets": {
     "directory": "./dist/build/h5",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "routes": [
+    { "pattern": "unibest.onlylee.cv", "custom_domain": true }
+  ]
 }
